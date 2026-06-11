@@ -1,0 +1,7 @@
+Aquí irá el código fuente de la aplicación.
+
+Ejemplos:
+- Python
+- NodeJS
+- Java
+- PHP

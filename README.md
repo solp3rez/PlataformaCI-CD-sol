@@ -1,1 +1,0 @@
-# PlataformaCI-CD-sol

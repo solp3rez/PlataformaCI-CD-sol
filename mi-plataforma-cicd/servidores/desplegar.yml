@@ -1,0 +1,8 @@
+---
+- name: Desplegar aplicación
+  hosts: workers
+
+  tasks:
+    - name: Actualizar aplicación
+      debug:
+        msg: "Aplicación desplegada correctamente"

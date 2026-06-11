@@ -1,0 +1,5 @@
+vm:
+  nombre: vm-demo
+  memoria: 4096
+  cpu: 2
+  disco: 20

@@ -1,0 +1,8 @@
+---
+- name: Crear VM
+  hosts: localhost
+
+  tasks:
+    - name: Crear VM
+      debug:
+        msg: "VM creada correctamente"

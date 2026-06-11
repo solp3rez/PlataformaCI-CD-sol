@@ -1,0 +1,8 @@
+---
+- name: Rollback
+  hosts: workers
+
+  tasks:
+    - name: Restaurar versión anterior
+      debug:
+        msg: "Rollback ejecutado"

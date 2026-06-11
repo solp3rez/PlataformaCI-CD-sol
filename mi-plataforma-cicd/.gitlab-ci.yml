@@ -1,0 +1,15 @@
+stages:
+  - test
+  - deploy
+
+test:
+  stage: test
+
+  script:
+    - echo "Ejecutando pruebas"
+
+deploy:
+  stage: deploy
+
+  script:
+    - bash scripts/deploy.sh
